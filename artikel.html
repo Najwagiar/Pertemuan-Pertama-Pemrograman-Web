@@ -1,0 +1,237 @@
+<!-- TUGAS ARTIKEL -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bubur Sumsum — Warisan Khas Nusantara</title>
+  <style>
+    :root{
+      --bg: #f5f2ed;
+      --accent: #8b5e3c;
+      --muted: #6b6b6b;
+    }
+    body{
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      margin: 0;
+      padding: 1.25rem;
+      background: var(--bg);
+      color: #222;
+      line-height: 1.6;
+    }
+    header{
+      text-align: center;
+      font-weight: bold;
+      padding: 1rem 0;
+      border-bottom: 2px solid rgba(0,0,0,0.06);
+    }
+    h1{ margin: 0.25rem 0; color: var(--accent) }
+    p.lead{ margin: .25rem 0 .75rem 0; color: var(--muted) }
+
+    main{
+      max-width: 900px;
+      margin: 1rem auto;
+      background: rgb(199, 188, 188);
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+      padding: 1.25rem;
+    }
+
+    .hero{
+      display: grid;
+      grid-template-columns: 1fr 300px;
+      gap: 1rem;
+      align-items: start;
+    }
+    .hero img{
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      object-fit: cover;
+      border: 1px solid rgba(0,0,0,0.06);
+    }
+    section{ margin-top: 0.75rem; }
+    h2{ margin: 0.5rem 0; color: #333; font-size: 1.1rem; }
+
+    ul, ol{
+      margin: 0.25rem 0 0.75rem 1.25rem;
+    }
+
+    .meta{ font-size: .9rem; color: var(--muted); }
+
+    footer{
+      text-align: center;
+      margin-top: 1rem;
+      font-size: .85rem;
+      color: var(--muted);
+    }
+
+    @media (max-width:720px){
+      .hero{ grid-template-columns: 1fr; }
+    }
+
+    /* Tabel */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 15px;
+        box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+        border-radius: 10px;
+        overflow: hidden;
+    }
+    th, td {
+        padding: 12px 15px;
+        border: 1px solid #ddd;
+    }
+    th {
+        background: #9ea3a9;
+        color: white;
+        text-align: left;
+    }
+    tr:nth-child(even) {
+        background: #ddbebe;
+    }
+
+    /* Form */
+    form {
+        background: #8d8181;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+        max-width: 450px;
+        margin-top: 15px;
+    }
+    form label {
+        display: block;
+        margin: 12px 0 6px;
+        font-weight: bold;
+        color: #333;
+    }
+    form input[type="text"], 
+    form input[type="email"], 
+    form input[type="password"] {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ada0a0;
+        border-radius: 8px;
+        transition: 0.2s;
+    }
+    form input[type="text"]:focus, 
+    form input[type="email"]:focus, 
+    form input[type="password"]:focus {
+        border-color: #742689;
+        outline: none;
+        box-shadow: 0 0 5px rgba(74,144,226,0.5);
+    }
+    form input[type="submit"] {
+        background: #b44f77;
+        color: rgb(203, 166, 166);
+        border: none;
+        padding: 12px 18px;
+        border-radius: 8px;
+        margin-top: 18px;
+        cursor: pointer;
+        transition: 0.3s;
+        font-weight: bold;
+    }
+    form input[type="submit"]:hover {
+        background: #1f2428;
+        transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Bubur Sumsum</h1>
+    <p class="lead">Kelezatan Tradisi Nusantara yang Selalu Bikin Rindu</p>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <p class="meta"><strong>Tulisan singkat ini menceritakan tentang bubur sumsum.</strong></p>
+
+        <section>
+          <p>
+            Bubur sumsum merupakan salah satu kuliner tradisional Indonesia yang telah melekat dalam budaya masyarakat sejak berabad-abad lalu. Hidangan berbahan dasar tepung beras ini dikenal dengan teksturnya yang lembut dan kuah gula merah yang manis legit.
+            <br><br>
+            Tak hanya menjadi santapan harian, bubur sumsum juga memiliki nilai filosofis dan sejarah panjang yang menjadikannya bagian penting dari warisan kuliner Nusantara.
+            <br><br>
+            Hingga kini pun, walaupun tak lekat dengan moment tradisi dan budaya, bubur sumsum pun masih bisa ditemui dan ada yang menjualnya. Masih menjadi pilihan kudapan pagi hari yang manis dan gurih.
+            <br><br>
+            Sejarah dan Asal-Usul Bubur Sumsum: Bubur sumsum berasal dari wilayah Jawa, Bali, dan Sumatra, dan telah dikenal sejak masa pra-kolonial. Nama "sumsum" merujuk pada warna putih dan tekstur lembut bubur yang menyerupai sumsum tulang.
+          </p>
+        </section>
+      </div>
+
+      <aside>
+        <img src="https://d1vbn70lmn1nqe.cloudfront.net/prod/wp-content/uploads/2023/07/11045117/X-Resep-Bubur-Sumsum-yang-Lembut-dan-Mudah-Dibuat.jpg" alt="Bubur Sumsum - ilustrasi" />
+        <p class="meta" style="text-align:center; margin-top:.5rem;">Bubur sumsum dengan kuah gula merah</p>
+      </aside>
+    </div>
+
+    <!-- TUGASSS TABEL-->
+
+    <h3>Data Teman Kelas:</h3>
+    <table>
+        <tr>
+            <th>No</th>
+            <th>Nama</th>
+            <th>Kelas</th>
+            <th>NIM</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Najwa</td>
+            <td>3C</td>
+            <td>24090082</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Paozan</td>
+            <td>3C</td>
+            <td>24090083</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Fitria</td>
+            <td>3C</td>
+            <td>24090088</td>
+        </tr>
+    </table>
+
+    <!-- TUGAS FORM -->
+
+    <h3>Formulir Pendaftaran:</h3>
+    <form>
+        <label>Nama:</label>
+        <input type="text" name="nama">
+
+        <label>Email:</label>
+        <input type="email" name="email">
+
+        <label>Password:</label>
+        <input type="password" name="password">
+
+        <input type="submit" value="Kirim">
+    </form>
+
+    <!--TUGAS LIST-->
+    
+    <h2>3. Membuat List dengan HTML</h2>
+    <p> List Terurut:</p>
+    <ol>
+      <li>Bangun Pagi</li>
+      <li>Sarapan</li>
+      <li>Berangkat Sekolah</li>
+    </ol>
+
+    <p>List Tidak Terurut:</p>
+    <ul>
+      <li>Nasi Goreng</li>
+      <li>Mie Ayam</li>
+      <li>Soto Ayam</li>
+    </ul>
+  </main>
+</body>
+</html>
